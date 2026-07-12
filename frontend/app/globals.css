@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --nb-bg: #131314;
+  --nb-surface: #1e1f20;
+  --nb-elevated: #282a2c;
+  --nb-hover: #303134;
+  --nb-border: #3c4043;
+  --nb-border-subtle: #2d2e30;
+  --nb-text: #e8eaed;
+  --nb-muted: #9aa0a6;
+  --nb-accent: #8ab4f8;
+  --nb-accent-hover: #aecbfa;
+  --nb-accent-muted: #1a2f4a;
+  --nb-user-bubble: #394457;
+  --nb-assistant-bubble: #1e1f20;
+  --nb-danger: #f28b82;
+  --nb-highlight: #3c3520;
+
+  --background: var(--nb-bg);
+  --foreground: var(--nb-text);
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Inter, "Google Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Dark scrollbar for NotebookLM-like panels */
+* {
+  scrollbar-color: #5f6368 transparent;
+  scrollbar-width: thin;
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: #5f6368;
+  border-radius: 4px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
